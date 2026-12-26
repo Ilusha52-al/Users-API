@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Users API — Лабораторная №12</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <strong><span class="logo">{ }</span> Users API</strong>
+      <span>Лабораторная №12</span>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Пользователи</h1>
+    <p>Выберите запрос и посмотрите, какой JSON вернёт сервер.</p>
+    <div class="layout">
+      <nav aria-label="Запросы">
+        <h2>Запросы</h2>
+        <button data-action="list"><b>GET</b>Список пользователей</button>
+        <button data-action="single" aria-pressed="true"><b>GET</b>Пользователь по ID</button>
+        <button data-action="create"><b class="post">POST</b>Создать пользователя</button>
+      </nav>
+      <section>
+        <form>
+          <div class="line">
+            <code><b id="method">GET</b> <span id="path">/api/users/2</span></code>
+            <button type="submit">Отправить <span aria-hidden="true">→</span></button>
+          </div>
+          <div id="single">
+            <label>ID пользователя<input id="userId" value="2" inputmode="numeric" required></label>
+          </div>
+          <div id="create" hidden>
+            <label>Имя<input id="name" value="Илья"></label>
+            <label>Должность<input id="job" value="Разработчик"></label>
+          </div>
+        </form>
+        <div class="response">
+          <div class="line">
+            <h2>Ответ сервера</h2>
+            <span id="status" role="status"></span>
+          </div>
+          <pre></pre>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
